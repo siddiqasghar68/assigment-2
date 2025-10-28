@@ -1,0 +1,667 @@
+    <!doctype html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PASHAMOB ZONE | Premium Mobile Accessories & Gadgets</title>
+  <meta name="description" content="Shop high-quality mobile accessories at PASHAMOB ZONE — chargers, cables, power banks, and more. Fast shipping and great prices for every device.">
+  <link rel="canonical" href="https://pashamob-zone.vercel.app/">
+
+  <!-- ✅ SEO Essentials -->
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="PASHAMOB ZONE">
+  <meta name="theme-color" content="#111111">
+
+  <!-- ✅ Open Graph (Facebook, LinkedIn, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pashamob-zone.vercel.app/">
+  <meta property="og:title" content="PASHAMOB ZONE | Premium Mobile Accessories">
+  <meta property="og:description" content="Discover top-quality mobile accessories and gadgets at unbeatable prices. Shop now with fast delivery!">
+  <meta property="og:image" content="https://pashamob-zone.vercel.app/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="PASHAMOB ZONE">
+
+  <!-- ✅ Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PASHAMOB ZONE | Premium Mobile Accessories">
+  <meta name="twitter:description" content="Shop mobile accessories, chargers, and more with fast shipping at PASHAMOB ZONE.">
+  <meta name="twitter:image" content="https://pashamob-zone.vercel.app/images/og-image.jpg">
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+  <!-- ✅ Preload Hero Image (Performance) -->
+  <link rel="preload" as="image" href="/images/hero-banner.webp">
+
+  <!-- ✅ Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- ✅ Structured Data (JSON-LD for Business) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PASHAMOB ZONE",
+    "url": "https://pashamob-zone.vercel.app/",
+    "logo": "https://pashamob-zone.vercel.app/images/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/pashamobzone",
+      "https://www.instagram.com/pashamobzone",
+      "https://www.twitter.com/pashamobzone"
+    ]
+  }
+  </script>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root {
+            --brand: #0d6efd;
+            --muted: #6c757d
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            line-height: 1.5;
+            color: #222;
+        }
+
+        .hero {
+            background: linear-gradient(180deg, rgba(13, 110, 253, 0.06), rgba(13, 110, 253, 0.02));
+            padding: 4rem 0
+        }
+
+        .product-card img {
+            height: 220px;
+            object-fit: cover
+        }
+
+        .badge-sale {
+            background: #ff6b6b;
+            color: #fff
+        }
+
+        footer {
+            background: #f8f9fa
+        }
+
+        .feature-icon {
+            font-size: 1.6rem;
+            color: var(--brand)
+        }
+
+        .category-card img {
+            height: 160px;
+            object-fit: cover
+        }
+
+        .testimonial {
+            background: #fff;
+            border: 1px solid #e9ecef;
+            padding: 1.25rem;
+            border-radius: .5rem
+        }
+
+        .faq dt {
+            font-weight: 600
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0
+        }
+
+        @media (min-width:1200px) {
+            .container-xl {
+                max-width: 1100px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container container-xl">
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="https://source.unsplash.com/160x40/?mobile,logo" alt="PASHAMOB ZONE logo" height="34"
+                    class="me-2">
+                <span class="fw-bold">PASHAMOB ZONE</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+                aria-controls="nav" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <form class="d-flex me-3" role="search" onsubmit="event.preventDefault(); performSearch()">
+                    <input id="searchInput" class="form-control me-2" type="search" placeholder="Search accessories"
+                        aria-label="Search">
+                    <button class="btn btn-outline-secondary" type="button" onclick="performSearch()"><i
+                            class="bi bi-search"></i></button>
+                </form>
+                <div class="d-flex align-items-center">
+                    <button class="btn btn-outline-primary me-2" onclick="toggleCart()"><i class="bi bi-cart"></i> <span
+                            id="cartCount" class="badge bg-primary rounded-pill ms-1">0</span></button>
+                    <a class="btn btn-primary" href="#checkout">Checkout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero">
+        <div class="container container-xl">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold">PASHAMOB ZONE — Mobile accessories that fit your life</h1>
+                    <p class="lead text-muted">Cases, chargers, earbuds, screen protectors and power banks — curated for
+                        quality and durability. Free shipping on orders over $49.</p>
+                    <div class="d-flex gap-2">
+                        <a href="#products" class="btn btn-lg btn-primary">Shop Bestsellers</a>
+                        <a href="#categories" class="btn btn-outline-secondary">Explore Categories</a>
+                    </div>
+                    <ul class="list-unstyled mt-4 small text-muted">
+                        <li><i class="bi bi-check2-circle me-2 text-success"></i>30-day returns • 1-year warranty on
+                            select items</li>
+                        <li><i class="bi bi-shield-lock me-2 text-success"></i>Secure checkout • Fast delivery</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="./images/mobile.jpg" alt="Mobile accessories"
+                        class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container container-xl">
+
+            <!-- Features -->
+            <section class="mb-5">
+                <div class="row text-center g-3">
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-truck"></i></div>
+                            <div class="fw-semibold">Free Shipping</div>
+                            <div class="small text-muted">Over $49</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-arrow-counterclockwise"></i></div>
+                            <div class="fw-semibold">Easy Returns</div>
+                            <div class="small text-muted">30-day policy</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-phone"></i></div>
+                            <div class="fw-semibold">Quality Checked</div>
+                            <div class="small text-muted">Durable & tested</div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="p-3">
+                            <div class="feature-icon mb-2"><i class="bi bi-shield-lock"></i></div>
+                            <div class="fw-semibold">Secure Payments</div>
+                            <div class="small text-muted">SSL & trusted gateways</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section id="categories" class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">Shop by category</h2>
+                    <a href="#products">View all products</a>
+                </div>
+                <div class="row g-3">
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="./images/phonecase.jpg"
+                                alt="Phone Cases" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Phone Cases</div>
+                                <div class="small text-muted">Protective & stylish</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="./images/cable.jpg"
+                                alt="Chargers" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Chargers & Cables</div>
+                                <div class="small text-muted">Fast charge options</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="./images/earbuds.jpg"
+                                alt="Audio" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Earbuds & Headphones</div>
+                                <div class="small text-muted">Noise-cancelling & wireless</div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <a class="card border-0 shadow-sm h-100 text-decoration-none text-dark category-card"
+                            href="#products">
+                            <img class="card-img" loading="lazy"
+                                src="./images/bank.jpg"
+                                alt="Power Banks" class="card-img-top rounded-top">
+                            <div class="card-body text-center">
+                                <div class="fw-semibold">Power Banks</div>
+                                <div class="small text-muted">High capacity & compact</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured products (long list: 16 items) -->
+            <section id="products" class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">Featured products</h2>
+                    <div>
+                        <label class="me-2">Sort</label>
+                        <select id="sortSelect" class="form-select d-inline-block w-auto" onchange="sortProducts()">
+                            <option value="default">Recommended</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="productGrid" class="row g-4">
+                    <!-- JS will insert product cards here -->
+                </div>
+
+                <!-- Pagination (visual only) -->
+                <div class="d-flex justify-content-center mt-4">
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination mb-0">
+                            <li class="page-item disabled"><a class="page-link" href="#">Previous</a></li>
+                            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                            <li class="page-item"><a class="page-link" href="#">2</a></li>
+                            <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+
+            <!-- Product category band -->
+            <section class="py-5 mb-5 bg-light rounded-3">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-6">
+                        <h3 class="mb-2">Quality accessories, tested for every day</h3>
+                        <p class="text-muted">At PASHAMOB ZONE we select durable accessories that protect and enhance
+                            your device. From shock-proof cases to USB-C fast chargers — every product is verified for
+                            compatibility and safety.</p>
+                        <a href="#products" class="btn btn-outline-primary">Shop all accessories</a>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img loading="lazy"
+                            src="https://nrmobileaccessories.com/cdn/shop/files/NR-acces.png?v=1735376168&width=3840"
+                            alt="Accessories showcase" class="img-fluid rounded">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="mb-5">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="h4 m-0">What customers say</h2>
+                    <a href="#contact">Write a review</a>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="./images/mehdi.jfif" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Mehdi Hasan.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Great cases—perfect fit for my phone and the material feels
+                                premium. Fast delivery!</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="./images/kishore.jpg" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Kishore Kumar.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Excellent chargers — quick charging and compact. Highly
+                                recommended.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial">
+                            <div class="d-flex align-items-center mb-2">
+                                <img src="./images/nfak.jfif" alt="Customer"
+                                    class="rounded-circle me-2" width="48" height="48">
+                                <div>
+                                    <div class="fw-semibold">Nusrat Fateh Ali Khan.</div>
+                                    <div class="small text-muted">Verified buyer</div>
+                                </div>
+                            </div>
+                            <p class="mb-0 small text-muted">Customer support was helpful when I had a question about
+                                compatibility. 5 stars.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ -->
+            <section class="mb-5">
+                <h2 class="h4 mb-3">Frequently asked questions</h2>
+                <dl class="row faq">
+                    <dt class="col-sm-3">Shipping time</dt>
+                    <dd class="col-sm-9 text-muted">Orders typically ship within 1–2 business days. Delivery depends on
+                        your location.</dd>
+
+                    <dt class="col-sm-3">Warranty</dt>
+                    <dd class="col-sm-9 text-muted">Select products include a 1-year limited warranty. See product page
+                        for details.</dd>
+
+                    <dt class="col-sm-3">Returns</dt>
+                    <dd class="col-sm-9 text-muted">30-day returns. Item must be unused and in original packaging.</dd>
+
+                    <dt class="col-sm-3">Payment methods</dt>
+                    <dd class="col-sm-9 text-muted">We accept major credit cards and trusted payment gateways.</dd>
+                </dl>
+            </section>
+
+            <!-- Newsletter & contact -->
+            <section id="about" class="mb-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-6">
+                        <h2 class="h4">About PASHAMOB ZONE</h2>
+                        <p class="text-muted">PASHAMOB ZONE is a mobile accessories specialist bringing durable,
+                            affordable and stylish accessories to customers across the country. Our team carefully
+                            selects each item to meet quality standards.</p>
+                        <ul class="small text-muted">
+                            <li>Curated selection — tested for quality</li>
+                            <li>Local support & warranties</li>
+                            <li>Secure checkout & privacy-first approach</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h3 class="h5">Stay in touch</h3>
+                        <form onsubmit="event.preventDefault(); subscribe()" class="row g-2">
+                            <div class="col-8">
+                                <input id="emailInput" type="email" class="form-control" placeholder="you@example.com"
+                                    required>
+                            </div>
+                            <div class="col-4">
+                                <button class="btn btn-primary w-100" type="submit">Subscribe</button>
+                            </div>
+                            <div class="col-12 mt-2 small text-muted">Subscribe for new arrivals, discounts, and
+                                how-tos.</div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact" class="mb-5">
+                <h2 class="h4 mb-3">Contact us</h2>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <form onsubmit="event.preventDefault(); contactUs()">
+                            <div class="mb-3">
+                                <label class="form-label">Full name</label>
+                                <input type="text" class="form-control" id="contactName" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email</label>
+                                <input type="email" class="form-control" id="contactEmail" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+                            </div>
+                            <button class="btn btn-primary" type="submit">Send message</button>
+                        </form>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="p-4 border rounded-3 bg-white shadow-sm">
+                            <h5>Support</h5>
+                            <p class="small text-muted mb-1"><strong>Email:</strong> support@pashamob-zone.example</p>
+                            <p class="small text-muted mb-1"><strong>Phone:</strong> +92 300 0000000</p>
+                            <p class="small text-muted mb-0"><strong>Address:</strong> Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Cart drawer -->
+    <div id="cartDrawer" class="position-fixed top-0 end-0 vh-100 bg-white shadow p-3"
+        style="width:380px;transform:translateX(110%);transition:transform .25s ease;z-index:1050">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h5 class="m-0">Your cart</h5>
+            <button class="btn-close" onclick="toggleCart()" aria-label="Close cart"></button>
+        </div>
+        <div id="cartItems" class="overflow-auto" style="max-height:60vh"></div>
+        <div class="mt-3">
+            <div class="d-flex justify-content-between align-items-center mb-2"><strong>Total</strong><strong
+                    id="cartTotal">$0.00</strong></div>
+            <a id="checkoutBtn" href="#checkout" class="btn btn-primary w-100">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container container-xl">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>PASHAMOB ZONE</h5>
+                    <p class="small text-muted">Mobile accessories curated for you. &copy; <span id="year"></span>
+                        PASHAMOB ZONE.</p>
+                </div>
+                <div class="col-md-2 mb-3">
+                    <h6>Shop</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#products">All Products</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#contact">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6>Support</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li>Shipping & returns</li>
+                        <li>Warranty</li>
+                        <li>Privacy policy</li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6>Connect</h6>
+                    <p class="small mb-1">Follow us on social media</p>
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Facebook"><i
+                                class="bi bi-facebook"></i></a>
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Instagram"><i
+                                class="bi bi-instagram"></i></a>
+                        <a class="btn btn-outline-secondary btn-sm" href="#" aria-label="Twitter"><i
+                                class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal fade" id="quickViewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <img id="modalImage" src="https://source.unsplash.com/800x800/?mobile,accessory"
+                                alt="Product image" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-6">
+                            <h3 id="modalTitle">Product title</h3>
+                            <p id="modalDesc" class="text-muted">Product description</p>
+                            <div class="mb-3"><strong id="modalPrice">$0.00</strong></div>
+                            <div class="d-flex gap-2 mb-3">
+                                <input id="modalQty" type="number" value="1" min="1" class="form-control w-25">
+                                <button class="btn btn-primary" onclick="addToCartFromModal()">Add to cart</button>
+                            </div>
+                            <div id="modalSku" class="small text-muted"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Product data (16 items) - using Unsplash source queries for images
+        const PRODUCTS = [
+            { id: 1, title: 'Rugged Armor Phone Case', price: 19.99, desc: 'Shockproof TPU case with raised edges for camera protection.', img: './images/rugged.jpg', sku: 'CASE-001' },
+            { id: 2, title: 'Clear Slim Case', price: 14.99, desc: 'Transparent slim case that shows your phone color.', img: './images/clear case.jpg', sku: 'CASE-002' },
+            { id: 3, title: 'Fast USB-C Charger 45W', price: 29.99, desc: 'Compact 45W USB-C fast charger with PD support.', img: './images/type c.jpg', sku: 'CHR-003' },
+            { id: 4, title: 'Magnetic Wireless Charger', price: 39.99, desc: 'Magnetic wireless charger for compatible phones.', img: './images/wireless.jpg', sku: 'CHR-004' },
+            { id: 5, title: 'USB-C to Lightning Cable', price: 9.99, desc: 'Durable braided cable for fast syncing and charging.', img: './images/USB.jpg', sku: 'CAB-005' },
+            { id: 6, title: 'Portable Power Bank 10000mAh', price: 34.99, desc: 'Slim power bank with fast charging output.', img: './images/POWERBANK.jpg', sku: 'PB-006' },
+            { id: 7, title: 'Noise Cancelling Earbuds', price: 59.99, desc: 'True wireless earbuds with active noise cancellation.', img: './images/Noise.jpg', sku: 'EAR-007' },
+            { id: 8, title: 'Sport Bluetooth Headphones', price: 49.99, desc: 'Sweatproof Bluetooth headphones for workouts.', img: './images/Headphones.jpg', sku: 'EAR-008' },
+            { id: 9, title: 'Tempered Glass Screen Protector', price: 12.99, desc: '9H hardness screen protector with oleophobic coating.', img: './images/Protector.jpg', sku: 'SP-009' },
+            { id: 10, title: 'Car Magnetic Phone Mount', price: 18.99, desc: 'Secure magnetic mount for dashboard and vents.', img: './images/car.jpg', sku: 'MNT-010' },
+            { id: 11, title: 'Stylish Wallet Case', price: 24.99, desc: 'Leather wallet case with card slots and kickstand.', img: './images/Case.jpg', sku: 'CASE-011' },
+            { id: 12, title: 'Smartwatch Band (Silicone)', price: 11.99, desc: 'Comfortable silicone band compatible with popular smartwatches.', img: './images/Band.jpg', sku: 'BND-012' },
+            { id: 13, title: 'USB-C Multiport Adapter', price: 39.99, desc: 'Hub with HDMI, USB-A, and SD card reader.', img: './images/Adapter.jpg', sku: 'HUB-013' },
+            { id: 14, title: 'Wireless Gaming Controller', price: 44.99, desc: 'Bluetooth controller for mobile gaming.', img: './images/Controller.jpg', sku: 'CTR-014' },
+            { id: 15, title: 'MagSafe Compatible Case', price: 22.99, desc: 'Slim case compatible with MagSafe accessories.', img: 'images/MagSafe.jpg', sku: 'CASE-015' },
+            { id: 16, title: 'Foldable Phone Stand', price: 8.99, desc: 'Portable stand for hands-free viewing.', img: 'images/Foldable.jpg', sku: 'ST-016' }
+        ];
+
+        // Render products
+        function renderProducts(list) {
+            const grid = document.getElementById('productGrid');
+            grid.innerHTML = '';
+            list.forEach(p => {
+                const col = document.createElement('div'); col.className = 'col-6 col-md-4 col-lg-3';
+                col.innerHTML = `
+      <div class="card product-card h-100 shadow-sm">
+        <div class="position-relative">
+          <img loading="lazy" src="${p.img}" alt="${p.title}" class="card-img-top rounded-top">
+          ${p.price < 20 ? '<span class="badge badge-sale position-absolute top-0 start-0 m-2 p-2">Sale</span>' : ''}
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">${p.title}</h6>
+          <p class="card-text text-muted small mb-2">${p.desc}</p>
+          <div class="mt-auto d-flex justify-content-between align-items-center">
+            <div class="fw-bold">$${p.price.toFixed(2)}</div>
+            <div>
+              <button class="btn btn-sm btn-outline-secondary me-2" onclick='openQuickView(${p.id})'><i class="bi bi-eye"></i></button>
+              <button class="btn btn-sm btn-primary" onclick='addToCart(${p.id},1)'><i class="bi bi-cart-plus"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+                grid.appendChild(col);
+            });
+        }
+
+        // Basic client-side cart
+        let CART = JSON.parse(localStorage.getItem('pashamob_cart') || '[]');
+        function saveCart() { localStorage.setItem('pashamob_cart', JSON.stringify(CART)); updateCartUI(); }
+        function addToCart(id, qty = 1) {
+            const item = CART.find(i => i.id === id);
+            if (item) item.qty += qty; else { const p = PRODUCTS.find(x => x.id === id); CART.push({ id: p.id, title: p.title, price: p.price, qty: qty }); }
+            saveCart();
+            alert('Added to cart');
+        }
+        function addToCartFromModal() { const id = Number(document.getElementById('quickViewModal').dataset.pid); const qty = Number(document.getElementById('modalQty').value || 1); addToCart(id, qty); var modal = bootstrap.Modal.getInstance(document.getElementById('quickViewModal')); modal.hide(); }
+        function updateCartUI() {
+            const count = CART.reduce((s, i) => s + i.qty, 0); document.getElementById('cartCount').textContent = count;
+            const items = document.getElementById('cartItems'); items.innerHTML = '';
+            let total = 0;
+            CART.forEach(it => {
+                total += it.price * it.qty;
+                const div = document.createElement('div'); div.className = 'd-flex justify-content-between align-items-center mb-2';
+                div.innerHTML = `<div><div class="fw-semibold">${it.title}</div><div class="small text-muted">Qty: ${it.qty}</div></div><div class="text-end"><div>$${(it.price * it.qty).toFixed(2)}</div><button class='btn btn-sm btn-link text-danger p-0' onclick='removeFromCart(${it.id})'>Remove</button></div>`;
+                items.appendChild(div);
+            });
+            document.getElementById('cartTotal').textContent = `$${total.toFixed(2)}`;
+        }
+        function removeFromCart(id) { CART = CART.filter(i => i.id !== id); saveCart(); }
+        function toggleCart() { const drawer = document.getElementById('cartDrawer'); if (drawer.style.transform.includes('110%')) drawer.style.transform = 'translateX(0)'; else drawer.style.transform = 'translateX(110%)'; }
+
+        // Quick view modal
+        function openQuickView(id) {
+            const p = PRODUCTS.find(x => x.id === id); const modal = new bootstrap.Modal(document.getElementById('quickViewModal'));
+            document.getElementById('modalImage').src = p.img; document.getElementById('modalTitle').textContent = p.title; document.getElementById('modalDesc').textContent = p.desc; document.getElementById('modalPrice').textContent = `$${p.price.toFixed(2)}`; document.getElementById('modalSku').textContent = 'SKU: ' + p.sku; document.getElementById('quickViewModal').dataset.pid = p.id; modal.show();
+        }
+
+        // Search (simple client-side)
+        function performSearch() { const q = document.getElementById('searchInput').value.trim().toLowerCase(); if (!q) return renderProducts(PRODUCTS); const filtered = PRODUCTS.filter(p => (p.title + ' ' + p.desc).toLowerCase().includes(q)); renderProducts(filtered); }
+
+        // Sorting
+        function sortProducts() { const val = document.getElementById('sortSelect').value; let clone = [...PRODUCTS]; if (val === 'price-asc') clone.sort((a, b) => a.price - b.price); if (val === 'price-desc') clone.sort((a, b) => b.price - a.price); renderProducts(clone); }
+
+        // Subscribe and contact (demo)
+        function subscribe() { const email = document.getElementById('emailInput').value || ''; if (!email) return alert('Please enter an email'); alert('Thanks! You are subscribed (demo)'); document.getElementById('emailInput').value = ''; }
+        function contactUs() { const name = document.getElementById('contactName').value; const email = document.getElementById('contactEmail').value; const msg = document.getElementById('contactMessage').value; if (!name || !email || !msg) return alert('Please fill all fields'); alert('Thanks, ' + name + ' — we received your message (demo)'); document.getElementById('contactName').value = ''; document.getElementById('contactEmail').value = ''; document.getElementById('contactMessage').value = ''; }
+
+        // Init
+        document.getElementById('year').textContent = new Date().getFullYear(); renderProducts(PRODUCTS); updateCartUI();
+
+        // Accessibility: keyboard shortcut to focus search (Alt+S)
+        document.addEventListener('keydown', e => { if (e.altKey && e.key.toLowerCase() === 's') { e.preventDefault(); document.getElementById('searchInput').focus(); } });
+    </script>
+
+    <!-- Google Analytics placeholder (replace MEASUREMENT_ID) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); } gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+
+</body>
+
+</html>
